@@ -1,4 +1,4 @@
-# Tripo Studio Local
+﻿# Tripo Studio Local
 
 > 把你**自己已登录的 Tripo Studio 网页会话**变成一个本地 3D 生成工作流 —— 命令行 + AI Agent 技能（SKILL.md），不需要官方 API Key，没有前端页面。
 
@@ -45,12 +45,12 @@ src/cli.mjs  ──▶ 下载模型文件到 ./tripo-out/ 或 --out 指定路径
 
 ```powershell
 # PowerShell
-git clone https://github.com/<you>/tripo-studio-local "$HOME\.dsh\skills\tripo-studio-local"
+git clone https://github.com/potato749/tripo-studio-local "$HOME\.dsh\skills\tripo-studio-local"
 ```
 
 ```bash
 # bash
-git clone https://github.com/<you>/tripo-studio-local ~/.dsh/skills/tripo-studio-local
+git clone https://github.com/potato749/tripo-studio-local ~/.dsh/skills/tripo-studio-local
 ```
 
 之后对 Agent 说“用本地 Tripo 生成一个低多边形宝箱”之类的话，它会读取 `SKILL.md` 并调用下面的命令。
@@ -59,7 +59,7 @@ git clone https://github.com/<you>/tripo-studio-local ~/.dsh/skills/tripo-studio
 ### 方式 B：当普通 CLI 用
 
 ```bash
-git clone https://github.com/<you>/tripo-studio-local
+git clone https://github.com/potato749/tripo-studio-local
 cd tripo-studio-local
 node src/cli.mjs help
 ```

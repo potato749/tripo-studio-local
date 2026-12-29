@@ -4,6 +4,24 @@
   "description": "Local CLI + agent skill for driving Tripo Studio (text-to-3D, image-to-3D, export) through your own logged-in browser session.",
   "type": "module",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/potato749/tripo-studio-local.git"
+  },
+  "homepage": "https://github.com/potato749/tripo-studio-local#readme",
+  "bugs": {
+    "url": "https://github.com/potato749/tripo-studio-local/issues"
+  },
+  "keywords": [
+    "tripo",
+    "tripo3d",
+    "text-to-3d",
+    "image-to-3d",
+    "3d-model",
+    "ai-agent",
+    "skill",
+    "cli"
+  ],
   "bin": {
     "tripo-local": "./src/cli.mjs"
   },
