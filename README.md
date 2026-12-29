@@ -1,8 +1,12 @@
-﻿# Tripo Studio Local
+# Tripo Studio Local
 
 > 把你**自己已登录的 Tripo Studio 网页会话**变成一个本地 3D 生成工作流 —— 命令行 + AI Agent 技能（SKILL.md），不需要官方 API Key，没有前端页面。
 
 用一句话或一张图生成 3D 模型，导出 `GLB / FBX / OBJ / STL / USDZ / 3MF` 到本地。给 AI Agent（DSH、Claude Code 等支持 `SKILL.md` 的工具）用，也可以直接在终端里敲。
+
+<p align="center"><img src="docs/preview.png" width="520" alt="示例输出：由本工具生成并导出的 PBR 模型（GLB，Blender 渲染）"></p>
+
+![终端流程示意（命令与输出格式以实际运行结果为准）](docs/demo.svg)
 
 ## 特性
 
@@ -243,6 +247,9 @@ tripo-studio-local/
     capture-session.mjs      一次性抓 Cookie + JWT
     live-sync.mjs            从 CDP 流量接住 JWT；--watch 常驻续期
     keepalive.mjs            用 Cookie 定时刷新 JWT
+  docs/
+    preview.png              示例输出渲染图（由本工具生成的 GLB 在 Blender 中渲染）
+    demo.svg                 终端流程示意卡
 ```
 
 ## License
