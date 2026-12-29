@@ -1,0 +1,13 @@
+node_modules/
+tripo-out/
+out/
+*.log
+.DS_Store
+Thumbs.db
+
+# Captured sessions contain a live JWT + cookie — never commit them.
+session.json
+*.session.json
+.tripo-workflow/
+edge-profile/
+.env

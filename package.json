@@ -1,0 +1,28 @@
+{
+  "name": "tripo-studio-local",
+  "version": "0.1.0",
+  "description": "Local CLI + agent skill for driving Tripo Studio (text-to-3D, image-to-3D, export) through your own logged-in browser session.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "tripo-local": "./src/cli.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "cli": "node src/cli.mjs",
+    "login": "node src/cli.mjs login",
+    "capture": "node scripts/capture-session.mjs",
+    "sync": "node scripts/live-sync.mjs",
+    "sync:watch": "node scripts/live-sync.mjs --watch",
+    "keepalive": "node scripts/keepalive.mjs"
+  },
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    "src",
+    "scripts"
+  ]
+}
