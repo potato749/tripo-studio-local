@@ -4,10 +4,6 @@
 
 用一句话或一张图生成 3D 模型，导出 `GLB / FBX / OBJ / STL / USDZ / 3MF` 到本地。给 AI Agent（DSH、Claude Code 等支持 `SKILL.md` 的工具）用，也可以直接在终端里敲。
 
-<p align="center"><img src="docs/preview.png" width="520" alt="ProtectZoo 的大树（Blender 渲染）"></p>
-
-![终端流程示意（命令与输出格式以实际运行结果为准）](docs/demo.svg)
-
 ## 特性
 
 - **文生 3D / 图生 3D**：`t2m`、`i2m`（自动上传参考图 → 审核 → 提交）
@@ -247,9 +243,6 @@ tripo-studio-local/
     capture-session.mjs      一次性抓 Cookie + JWT
     live-sync.mjs            从 CDP 流量接住 JWT；--watch 常驻续期
     keepalive.mjs            用 Cookie 定时刷新 JWT
-  docs/
-    preview.png              示例图：ProtectZoo 的大树渲染（Blender）
-    demo.svg                 终端流程示意卡
 ```
 
 ## License
